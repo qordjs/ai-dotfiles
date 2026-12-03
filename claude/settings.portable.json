@@ -1,0 +1,12 @@
+﻿{
+    "skillOverrides":  {
+                           "gstack":  "name-only",
+                           "browse":  "name-only",
+                           "design-review":  "name-only",
+                           "qa":  "name-only",
+                           "qa-only":  "name-only",
+                           "review":  "name-only",
+                           "gstack-upgrade":  "user-invocable-only",
+                           "codex":  "off"
+                       }
+}
